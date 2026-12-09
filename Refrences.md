@@ -10,3 +10,5 @@ Here are the images I based it off of that i took
 <img width="3150" height="1350" alt="image" src="https://github.com/user-attachments/assets/9fe93449-fffe-4de3-875e-bb14c67f6481" />
 <img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/82f46598-d961-4d97-8fde-819dc7d03739" />
 <img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/ab314c7b-ecd9-4150-9c2f-8f84caf6fd34" />
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/69fcded2-9b91-4197-a78a-2ce26071d95f" />
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/397c92de-4a66-4b8d-a67a-677fa8a382f4" />
