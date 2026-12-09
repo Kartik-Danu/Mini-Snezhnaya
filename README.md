@@ -1,10 +1,9 @@
 This is my mini simplified model of the Tsaritsa's castle from Genshin Impact.
+This project was going to be a battle suit of armor but i gave up.
 
 
 
-Why you made it
-
-I made this because I like modeling complex things and i also like castles and Genshin Impact. This project was intentionally going to have a marble system, but that got scrapped, sadly, so I could submit on time.
+I made this because I like modeling complex things and i also like castles, marble mazes/contraptions and Genshin Impact. I originally planned to include a marble system, but I had to scrap it to submit on time.
 
 Screenshots of your project:
 
